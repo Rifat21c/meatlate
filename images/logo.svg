@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="200" height="80">
+  <!-- Background -->
+  <rect x="10" y="10" width="492" height="492" rx="20" ry="20" fill="#8B0000"/>
+  
+  <!-- Text -->
+  <text x="256" y="200" font-family="Arial, sans-serif" font-size="60" font-weight="bold" text-anchor="middle" fill="#FFF">MEAT</text>
+  <text x="256" y="280" font-family="Arial, sans-serif" font-size="60" font-weight="bold" text-anchor="middle" fill="#FFF">MARKET</text>
+  
+  <!-- Meat icon -->
+  <path d="M150 350c0 0 30-20 100-20s100 20 100 20" stroke="#FFF" stroke-width="8" fill="none"/>
+  <path d="M170 330c0 0 20-10 80-10s80 10 80 10" stroke="#FFF" stroke-width="6" fill="none"/>
+</svg>
